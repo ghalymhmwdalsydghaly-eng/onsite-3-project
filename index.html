@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>food lover</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" href="img/favicon.ico">
+    <script src="menu.js"></script>
+
+</head>
+
+<body>
+    <main>
+        <header id="home">
+            <div class="headr">
+                <div class="navbar">
+                    <img src="img/logo.png" alt="">
+                    <nav>
+                        <ul>
+                            <li><a href="#home">home</a></li>
+                            <li><a href="#about">about</a></li>
+                            <li><a href="#Menu">Menu</a></li>
+                            <li><a href="#Gallery">Gallery</a></li>
+                            <li><a href="#Contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="cont">
+                    <h3>Welcome To <span style="color: gold;">Food Lover</span> Resturant</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed, aliquam.</p>
+                    <a href="#Menu" class="btn">book a table</a>
+
+                </div>
+            </div>
+
+
+        </header>
+        <section id="about">
+            <div class="countair">
+                <div class="title">
+                    <h2>The Food Lover history</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                <div class="about-cont">
+                    <div class="left">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusamus esse ut id mollitia
+                            eligendi
+                            nemo,
+                            totam culpa reprehenderit dolor sequi eveniet eos eaque, voluptatibus necessitatibus hic cum
+                            vero
+                            odio
+                            commodi.<br>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusamus esse ut id mollitia
+                            eligendi
+                            nemo,
+                            totam culpa reprehenderit dolor sequi eveniet eos eaque, voluptatibus necessitatibus hic cum
+                            vero
+                            odio
+                            commodi.</p>
+                        <div class="btn2">
+                            <a href="#">learn more</a>
+                        </div>
+                    </div>
+                    <img src="img/about_img.png" alt="">
+
+                </div>
+
+
+            </div>
+
+        </section>
+        <section id="offers">
+            <div class="container">
+                <div class="title">
+                    <h2>Our Special Offers</h2>
+                    <p>More than 25+ years of experience</p>
+                </div>
+                <div class="offers-items-wrapper">
+                    <div class="offers-items">
+                        <div class="offer-item">
+                            <img src="./img/offer1.png" alt="Quattro Pasta">
+                            <div>
+                                <h3>Quattro Pasta</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam,
+                                    quibusdam.</p>
+                                <p><del>$ 55.00</del> <span class="primary text">$18.00</span></p>
+                            </div>
+                        </div>
+
+                        <div class="offer-item">
+                            <img src="./img/offer2.png" alt="Vegertarian Pasta">
+                            <div>
+                                <h3>Vegertarian Pasta</h3>
+
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam,
+                                    quibusdam.</p>
+                                <p><del>$ 55.00</del> <span class="primary text">$18.00</span></p>
+                            </div>
+                        </div>
+
+                        <div class="offer-item">
+                            <img src="./img/offer3.png" alt="Gluten-Free Pasta">
+                            <div>
+                                <h3>Gluten-Free Pasta</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam,
+                                    quibusdam.</p>
+                                <p><del>$ 55.00</del> <span class="primary text">$18.00</span></p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <button class="prevbtn">&#10094;</button>
+                <button class="nextbtn">&#10095;</button>
+            </div>
+        </section>
+        <section id="Menu">
+            <div class="Container">
+                <div class="title">
+                    <h1>Our Special Menu</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                <div class="menu">
+                    <div class="left">
+                        <script>
+                            for (i = 0; i < 6; i++) {
+                                document.write(` 
+             <div class="menu-about"> 
+                <img src="${menuItems[i].image}" alt=""> 
+                <div class="menu-cont"> 
+                   <div class="content"> 
+                    <div class="head">
+                      <h3>${menuItems[i].name} </h3>
+                      <span> ${menuItems[i].price}</span>  
+                    
+                    </div>
+                    <div class="line">
+                     <hr>
+                    </div>       
+                    <p>${menuItems[i].description}.</p>         
+                </div> 
+            </div> 
+    </div> 
+
+            `)
+                            };
+                        </script>
+
+                    </div>
+                    <div class="right">
+                        <script>
+                            for (i = 6; i < 12; i++) {
+                                document.write(` 
+                             <div class="menu-about"> 
+                                <img src="${menuItems[i].image}" alt=""> 
+                                <div class="menu-cont"> 
+                                   <div class="content"> 
+                                    <div class="head">
+                                      <h3>${menuItems[i].name} </h3>
+                                      <span> ${menuItems[i].price}</span>  
+                                    
+                                    </div>
+                                    <div class="line">
+                                     <hr>
+                                    </div>       
+                                    <p>${menuItems[i].description}.</p>         
+                                </div> 
+                            </div> 
+                    </div> 
+
+                            `)
+                            };
+                        </script>
+                    </div>
+                </div>
+                <div class="a">
+                    <a href="#">learn menu</a>
+                </div>
+            </div>
+        </section>
+        <section id="day">
+            <div class="countair">
+                <div class="day-time-items">
+                    <div class="day-time">
+                        <img src="img/breckfastIcon.png" alt="">
+                        <h3>Breakfast</h3>
+                        <p>8:00 am to 10:00 am</p>
+                    </div>
+                    <div class="day-time">
+                        <img src="img/lunchIcon.png" alt="">
+                        <h3>Lunch</h3>
+                        <p>4:00 pm to 7:00 pm</p>
+                    </div>
+                    <div class="day-time">
+                        <img src="img/dinnerIcon.png" alt="">
+                        <h3>Dinner</h3>
+                        <p>9:00 pm to 1:00 am</p>
+                    </div>
+                    <div class="day-time">
+                        <img src="img/dessertIcon.png" alt="">
+                        <h3>Dessert</h3>
+                        <p>All Day</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="gallery">
+            <div class="container">
+                <h2>Our Food Gallery</h2>
+                <div class="img-gallery-section">
+                    <img src="./img/gallery1.jpeg" alt="gallery1">
+                    <img src="./img/gallery2.jpeg" alt="gallery1">
+                    <img src="./img/gallery3.jpeg" alt="gallery1">
+                    <img src="./img/gallery4.jpeg" alt="gallery1">
+                    <img src="./img/gallery5.jpeg" alt="gallery1">
+                    <img src="./img/gallery6.jpeg" alt="gallery1">
+                </div>
+            </div>
+            <div id="boxCont">
+                <div id="boxitem">
+                    <i id="prev-btn" class="fa-solid fa-circle-left fa-2x"></i>
+                    <i id="close-btn" class="fa-solid fa-circle-xmark fa-2x"></i>
+                    <i id="next-btn" class="fa-solid fa-circle-right fa-2x"></i>
+                </div>
+            </div>
+        </section>
+        <section id="Contact">
+            <div class="Container">
+                <div class="contacat">
+                    <div class="text">
+                        <h2>ADDRESS</h2>
+                        <p>
+                            <i class="fa-solid fa-location-dot icon"></i> We-School,Mansoura
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-phone icon"></i> Phone: 01065411961
+                        </p>
+                        <p>
+                            <i class="fa-regular fa-envelope icon"></i> zemad2373@gmail.com
+                        </p>
+                        <h2>WORKING HOURS</h2>
+                        <p>8:00 am to 11:00 pm an Weekdays</p>
+                        <p>11:00 am to 1:00 am an Weekends</p>
+                        <h2>FOLLOW US</h2>
+                        <div class="social">
+                            <a href="https://www.facebook.com" target="_blank">
+                                <i class="fa-brands fa-square-facebook"></i>
+                            </a>
+                            <a href="https://www.twitter.com" target="_blank">
+                                <i class="fa-brands fa-square-x-twitter"></i>
+                            </a>
+                            <a href="https://www.linkedin.com" target="_blank">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="form">
+                        <form action="" id="validation">
+                            <input type="text" id="nameof" placeholder="Full Name">
+                            <p id="p" style="color:red; "></p>
+                            <input type="email" id="email" placeholder="Your Email">
+                            <p id="p1" style="color:red"></p>
+                            <input type="text" id="subject" placeholder="subject">
+                            <p id="p3" style="color:red"></p>
+                            <textarea id="message" placeholder=" message"></textarea>
+                            <p id="p4" style="color:red"></p>
+                            <button type="submit" class="btn btn-thrid">SEND MESSAGE</button>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <footer>
+            <p>Copyright &copy; 2024 All rights reserved | made by
+                <b>
+                    <a href="#" target="_blank">We Studen</a>
+                </b>
+            </p>
+        </footer>
+    </main>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
